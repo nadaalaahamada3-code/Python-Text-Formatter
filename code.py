@@ -1,0 +1,6 @@
+text = input("Write a Sentence: ")
+print("Original Text:", text)
+print("Upper Case:", text.upper())
+print("Lower Case:", text.lower())
+print("Number Of Characters:", len(text))
+print("Reversed:", text[::-1])
